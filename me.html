@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stoic Philosophy</title>
+    <style>
+        /* Grey Theme Palette */
+        :root {
+            --bg-color: #2d3436;          /* Deep Slate Background */
+            --card-bg: #ffffff;           /* Clean White Cards */
+            --text-main: #2d3436;         /* Dark Charcoal for text */
+            --text-muted: #636e72;        /* Medium Grey for roles */
+            --accent-border: #dfe6e9;     /* Light Grey for lines */
+            --quote-bg: #f8f9fa;          /* Very Light Grey for quote blocks */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-main);
+            line-height: 1.8;
+            background-color: var(--bg-color); /* No more background image */
+        }
+
+        .container {
+            max-width: 700px; /* Narrower for better focus */
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: var(--card-bg);
+            margin-bottom: 40px;
+            border-radius: 4px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            letter-spacing: 12px;
+            text-transform: uppercase;
+            margin: 0;
+            font-weight: 300;
+        }
+
+        header p {
+            font-style: italic;
+            color: var(--text-muted);
+            margin-top: 15px;
+            font-size: 0.95rem;
+            letter-spacing: 2px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 50px;
+            border-radius: 4px;
+            margin-bottom: 30px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .role {
+            font-weight: bold;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-size: 0.7rem;
+            letter-spacing: 5px;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .card h2 {
+            margin: 0 0 20px 0;
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+        }
+
+        .card h2 a {
+            text-decoration: none;
+            color: inherit;
+            border-bottom: 1px solid transparent;
+            transition: 0.3s;
+        }
+
+        .card h2 a:hover {
+            color: var(--text-muted);
+            border-bottom: 1px solid var(--text-muted);
+        }
+
+        .philosopher-bio {
+            font-size: 1.05rem;
+            color: #444;
+            margin-bottom: 30px;
+        }
+
+        blockquote {
+            font-size: 1.2rem;
+            margin: 30px 0 0 0;
+            padding: 25px;
+            background: var(--quote-bg);
+            border-top: 1px solid var(--accent-border);
+            border-bottom: 1px solid var(--accent-border);
+            font-style: italic;
+            color: #2d3436;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #636e72;
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>STOICISM</h1>
+            <p>Focus on what you can control.</p>
+            <p>by: Dave Taaca</p>
+        </header>
+
+        <main>
+            <article class="card">
+                <span class="role">The Emperor</span>
+                <h2><a href="https://en.wikipedia.org/wiki/Marcus_Aurelius" target="_blank">Marcus Aurelius</a></h2>
+                <p class="philosopher-bio">
+                    The leader of the Roman Empire who practiced philosophy in the face of war and plague. His private notes remind us that the quality of our lives depends on the quality of our thoughts.
+                </p>
+                <blockquote>
+                    "The happiness of your life depends upon the quality of your thoughts."
+                </blockquote>
+            </article>
+
+            <article class="card">
+                <span class="role">The Statesman</span>
+                <h2><a href="https://en.wikipedia.org/wiki/Seneca_the_Younger" target="_blank">Seneca</a></h2>
+                <p class="philosopher-bio">
+                    A prominent writer and advisor in Rome. He taught that we often suffer more in our imagination than in reality and that time is our most precious resource.
+                </p>
+                <blockquote>
+                    "Luck is what happens when preparation meets opportunity."
+                </blockquote>
+            </article>
+
+            <article class="card">
+                <span class="role">The Teacher</span>
+                <h2><a href="https://en.wikipedia.org/wiki/Epictetus" target="_blank">Epictetus</a></h2>
+                <p class="philosopher-bio">
+                    Born into slavery, he later gained freedom and founded a school of philosophy. He famously taught that while we cannot choose our external circumstances, we always choose how we respond.
+                </p>
+                <blockquote>
+                    "No man is free who is not master of himself."
+                </blockquote>
+            </article>
+        </main>
+
+        <footer>
+            <p>Built for clarity and peace.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
